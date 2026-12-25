@@ -19,8 +19,8 @@ of artificial intelligence, finance and financial technology.
 
 | Module | Focus Area | Status |
 |:------:|------------|--------|
-| 01 | Python Fundamentals | 🟡 In Progress |
-| 02 | Data Structures and Algorithms | ⚪ Planned |
+| 01 | Python Fundamentals | 🟢 Completed |
+| 02 | Data Structures and Algorithms | 🟢 Completed |
 | 03 | Data Analysis and Manipulation | ⚪ Planned |
 | 04 | Data Visualization | ⚪ Planned |
 | 05 | Machine Learning | ⚪ Planned |
@@ -35,7 +35,7 @@ of artificial intelligence, finance and financial technology.
 | No. | Assignment | Key Concepts | Notebook | Run |
 |:---:|------------|--------------|:--------:|:---:|
 | 01 | Python Fundamentals | Lists, Sets, Conditional Statements, Arithmetic Operations | [View Notebook](assignments/01-python-fundamentals.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HamzaFarooq2002/AI-Engineering-in-Finance/blob/main/assignments/01-python-fundamentals.ipynb) |
-
+| 02 | Agentic Payment Mandate System | Dictionaries, Functions, Loops, Conditionals, Error Handling | [View Notebook](assignments/Agentic_Payment_MiniProject.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HamzaFarooq2002/AI-Engineering-in-Finance/blob/main/assignments/Agentic_Payment_MiniProject.ipynb) |
 ## Technical Toolkit
 
 | Category | Tools and Technologies |
