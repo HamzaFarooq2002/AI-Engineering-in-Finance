@@ -34,7 +34,7 @@ of artificial intelligence, finance and financial technology.
 
 | No. | Assignment | Key Concepts | Notebook | Run |
 |:---:|------------|--------------|:--------:|:---:|
-| 01 | Python Fundamentals | Lists, Sets, Conditional Statements, Arithmetic Operations | [View Notebook](assignments/01-python-fundamentals.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HamzaFarooq2002/AI-Engineering-in-Finance/blob/main/assignments/01-python-fundamentals.ipynb) |
+| 01 | Python Fundamentals | Lists, Sets, Conditional Statements, Arithmetic Operations | [View Notebook](assignments/Python_Fundamentals_Assignment_1.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HamzaFarooq2002/AI-Engineering-in-Finance/blob/main/assignments/Python_Fundamentals_Assignment_1.ipynb) |
 | 02 | Agentic Payment Mandate System | Dictionaries, Functions, Loops, Conditionals, Error Handling | [View Notebook](assignments/Agentic_Payment_MiniProject.ipynb) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HamzaFarooq2002/AI-Engineering-in-Finance/blob/main/assignments/Agentic_Payment_MiniProject.ipynb) |
 ## Technical Toolkit
 
